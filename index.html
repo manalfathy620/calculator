@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="css/all.css"> -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body class="border-box m-0 p-0 bg-gray-50 [letter-spacing:1px] dark:text-white">
+ 
+ 
+  
+<section class="flex justify-center items-center h-screen ">
+    <div class="container btn1 mx-auto px-4 py-2 flex flex-col gap-4 bg-red-100 rounded-lg w-[350px] h-[500px]">
+        <input id="inp"  type="text" class="py-4 border-none outline-none rounded-lg bg-transparent" >
+        <div class="flex gap-2 ">
+        <button id="cl"  class="px-5 py-4 rounded-lg  bg-gray-100 hover:opacity-70  grow shadow ">CL</button>
+        <button class="px-5 py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow ">DL</button>
+        <button value="%" class="px-6 py-4 operation  rounded-lg bg-gray-100 hover:opacity-70  grow shadow">%</button>
+        <button value="/" class="px-6 operation py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow">/</button>
+        </div> 
+
+         <div class="flex gap-2 ">
+        <button value="7" class="px-6 nums py-4 rounded-lg bg-gray-100 hover:opacity-70 grow shadow ">7</button>
+        <button value="8" class="px-6 nums py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow ">8</button>
+        <button value="9" class="px-6 nums py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow">9</button>
+        <button value="*" class="px-6 operation py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow">*</button>
+        </div> 
+
+        <div class="flex gap-2">
+        <button value="4" class="px-6 nums py-4 rounded-lg bg-gray-100 hover:opacity-70  grow shadow">4</button>
+        <button value="5" class="px-6 nums py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">5</button>
+        <button value="6" class="px-6 nums py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">6</button>
+        <button value="+" class="px-6 operation py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">+</button>
+        </div> 
+
+        <div class="flex gap-2">
+        <button value="1" class="px-6 py-4 nums rounded-lg bg-gray-100 grow hover:opacity-70  shadow">1</button>
+        <button value="2" class="px-6 py-4 nums rounded-lg bg-gray-100 grow hover:opacity-70  shadow">2</button>
+        <button value="3" class="px-6 py-4 nums rounded-lg bg-gray-100 grow hover:opacity-70  shadow">3</button>
+        <button value="-" class="px-6 operation py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">-</button>
+        </div>
+
+        <div class="flex gap-2">
+        <button value="0" class="px-6 nums py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">0</button>
+        <button value="00" class="px-5 nums py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">00</button>
+        <button value="." class="px-6 py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">.</button>
+        <button value="=" class="px-6 equal py-4 rounded-lg bg-gray-100 grow hover:opacity-70  shadow">=</button>
+        </div>
+
+    </div>
+</section>
+
+   
+
+
+
+
+   <script src="js/script.js"></script>
+</body>
+</html>
